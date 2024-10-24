@@ -22,8 +22,9 @@ media/
 # Virtual environment
 venv/
 env/
-.env
 
 # IDE-specific files
 *.vscode/
 *.idea/
+config.bat
+node_modules
